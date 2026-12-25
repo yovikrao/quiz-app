@@ -1,0 +1,116 @@
+{
+  "title": "Class 9 Algebra",
+  "description": "Class 9 | Math | Algebra",
+  "questions": [
+    {
+      "question": "What is the degree of the polynomial 4x^3 - 7x^2 + 2x - 9?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "3",
+      "explanation": "The highest power of x in the polynomial is 3."
+    },
+    {
+      "question": "Which expression is a polynomial in one variable?",
+      "options": [
+        "x + 1/x",
+        "sqrt(x) + 2",
+        "3x^2 - 5x + 1",
+        "x^2 + y"
+      ],
+      "answer": "3x^2 - 5x + 1",
+      "explanation": "Only 3x^2 - 5x + 1 has whole-number exponents on a single variable x."
+    },
+    {
+      "question": "What is the value of p(2) if p(x) = x^2 - 3x + 4?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": "2",
+      "explanation": "p(2) = 4 - 6 + 4 = 2."
+    },
+    {
+      "question": "By the Factor Theorem, if (x - 1) is a factor of p(x), then:",
+      "options": [
+        "p(1) = 1",
+        "p(-1) = 0",
+        "p(1) = 0",
+        "p(0) = 1"
+      ],
+      "answer": "p(1) = 0",
+      "explanation": "If (x - a) is a factor of p(x), then p(a) = 0."
+    },
+    {
+      "question": "Expand (x + 5)(x - 5).",
+      "options": [
+        "x^2 - 10",
+        "x^2 - 25",
+        "x^2 + 25",
+        "x^2 - 10x + 25"
+      ],
+      "answer": "x^2 - 25",
+      "explanation": "Using (a + b)(a - b) = a^2 - b^2 gives x^2 - 25."
+    },
+    {
+      "question": "What is the zero of the linear polynomial p(x) = 2x + 6?",
+      "options": [
+        "3",
+        "-3",
+        "6",
+        "-6"
+      ],
+      "answer": "-3",
+      "explanation": "2x + 6 = 0 => x = -3."
+    },
+    {
+      "question": "Which algebraic identity equals (a + b)^3?",
+      "options": [
+        "a^3 + b^3",
+        "a^3 + 3a^2b + 3ab^2 + b^3",
+        "a^3 - 3a^2b + 3ab^2 - b^3",
+        "a^3 + ab + b^3"
+      ],
+      "answer": "a^3 + 3a^2b + 3ab^2 + b^3",
+      "explanation": "The cube of a sum expands to a^3 + 3a^2b + 3ab^2 + b^3."
+    },
+    {
+      "question": "In the linear equation 2x + 3y = 12, if y = 2, what is x?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": "3",
+      "explanation": "2x + 6 = 12 => 2x = 6 => x = 3."
+    },
+    {
+      "question": "How many solutions does a linear equation in two variables have?",
+      "options": [
+        "No solution",
+        "Unique solution",
+        "Two solutions",
+        "Infinitely many solutions"
+      ],
+      "answer": "Infinitely many solutions",
+      "explanation": "For every real value of one variable, there is a corresponding value of the other."
+    },
+    {
+      "question": "Factorize x^2 - 9x + 20.",
+      "options": [
+        "(x - 4)(x - 5)",
+        "(x + 4)(x + 5)",
+        "(x - 2)(x - 10)",
+        "(x - 1)(x - 20)"
+      ],
+      "answer": "(x - 4)(x - 5)",
+      "explanation": "Two numbers whose sum is -9 and product is 20 are -4 and -5."
+    }
+  ]
+}
